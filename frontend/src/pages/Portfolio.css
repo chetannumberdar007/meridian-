@@ -1,0 +1,204 @@
+.portfolio {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---- Nav ---- */
+.p-nav {
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  z-index: 10;
+}
+
+.p-nav-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.p-wordmark {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.p-nav-links {
+  display: flex;
+  gap: 20px;
+  margin-right: auto;
+}
+
+.p-nav-links a {
+  font-size: 14px;
+  color: var(--parchment-dim);
+}
+
+.p-nav-links a:hover {
+  color: var(--parchment);
+}
+
+.p-nav-actions,
+.p-nav-account {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.p-nav-greeting {
+  font-size: 13.5px;
+  color: var(--parchment-dim);
+}
+
+.p-link-btn {
+  background: none;
+  border: none;
+  color: var(--parchment-dim);
+  font-size: 14px;
+  cursor: pointer;
+  padding: 6px 4px;
+}
+
+.p-link-btn:hover {
+  color: var(--parchment);
+}
+
+.p-cta {
+  background: var(--amber);
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  font-size: 13.5px;
+  padding: 9px 16px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+
+.p-cta:hover {
+  filter: brightness(1.08);
+}
+
+.p-cta-secondary {
+  background: transparent;
+  color: var(--parchment);
+  border: 1px solid var(--line-strong);
+  font-size: 13.5px;
+  font-weight: 500;
+  padding: 9px 16px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.p-cta-secondary:hover {
+  border-color: var(--parchment-dim);
+  background: var(--panel);
+}
+
+/* ---- Hero ---- */
+.p-hero {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 80px 24px 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.p-eyebrow {
+  font-size: 11.5px;
+  letter-spacing: 0.12em;
+  color: var(--amber);
+  font-weight: 500;
+}
+
+.p-hero-title {
+  font-size: clamp(32px, 5vw, 46px);
+}
+
+.p-hero-sub {
+  max-width: 480px;
+  font-size: 16px;
+}
+
+.p-hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 6px;
+}
+
+/* ---- Sections ---- */
+.p-section {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  border-top: 1px solid var(--line);
+}
+
+.p-section-title {
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+.p-about-text {
+  font-size: 15px;
+  max-width: 620px;
+}
+
+.p-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.p-skill-pill {
+  background: var(--panel);
+  border: 1px solid var(--line-strong);
+  color: var(--parchment);
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+
+.p-contact-link {
+  color: var(--amber);
+  font-weight: 500;
+}
+
+.p-contact-link:hover {
+  text-decoration: underline;
+}
+
+/* ---- Footer ---- */
+.p-footer {
+  border-top: 1px solid var(--line);
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  max-width: 960px;
+  margin: 0 auto;
+  width: 100%;
+  font-size: 13px;
+  color: var(--parchment-dim);
+}
+
+.p-footer-dim {
+  opacity: 0.8;
+}
+
+@media (max-width: 640px) {
+  .p-nav-links {
+    display: none;
+  }
+}
