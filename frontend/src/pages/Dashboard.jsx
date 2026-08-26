@@ -52,7 +52,7 @@ export default function Dashboard() {
 
       <main className="dash-main">
         <div className="dash-welcome">
-          <h1>Welcome back, {user?.name?.split(" ")[0]} 👋</h1>
+          <h1>Welcome back !</h1>
           <p>Hello Friends This is My Portfolio Dashboard 
             MySelf Chetan Numberdar Student Of Cse At IGU Meerpur.</p>
         </div>

@@ -64,12 +64,6 @@ export default function ProfileSection() {
 
       <form className="d-form" onSubmit={handleSubmit}>
         <div className="d-field">
-          <label>Photo URL</label>
-          <input type="url" placeholder="https://…" value={values.photoUrl} onChange={(e) => update("photoUrl", e.target.value)} />
-          {values.photoUrl && <img src={values.photoUrl} alt="Preview" className="d-photo-preview" />}
-        </div>
-
-        <div className="d-field">
           <label>Name</label>
           <input type="text" value={values.name} onChange={(e) => update("name", e.target.value)} />
           {fieldErrors.name && <span className="d-field-error">{fieldErrors.name}</span>}
@@ -89,11 +83,6 @@ export default function ProfileSection() {
         <div className="d-field">
           <label>Phone</label>
           <input type="tel" value={values.phone} onChange={(e) => update("phone", e.target.value)} />
-        </div>
-
-        <div className="d-field">
-          <label>LinkedIn</label>
-          <input type="url" placeholder="https://linkedin.com/in/…" value={values.linkedin} onChange={(e) => update("linkedin", e.target.value)} />
         </div>
 
         <div className="d-field">

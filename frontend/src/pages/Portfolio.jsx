@@ -6,8 +6,9 @@ import "./Portfolio.css";
 // --- Edit these to make the page yours -------------------------------
 const NAME = "Chetan Numberdar";
 const TAGLINE = "Computer Science student, building small things and learning in public.";
-const ABOUT =
-  "I'm a student studying at indira gandhi university meerpur. I'm interested in full stack web development and currently learning [some new ai tools technologies]. This section is a good place for a couple of sentences about who you are and what you're working toward.";
+
+const ABOUT = "I'm a Student Studying At Indira Gandhi University Meerpur. I'm Interested In Full Stack Web Development And Currently Learning [Some New Tools And Technologies Due To Which I Can Create Some Professional Websites].";
+
 const SKILLS = ["JavaScript", "React", "Python", "SQL", "Git"];
 const CONTACT_EMAIL = "chetannumberdar8@gmail.com";
 // -----------------------------------------------------------------------
@@ -20,7 +21,7 @@ export default function Portfolio() {
     <div className="portfolio">
       <main>
         <section className="p-hero">
-          <p className="p-eyebrow mono">STUDENT PORTFOLIO</p>
+          <p className="p-eyebrow mono">MY PORTFOLIO</p>
           <h1 className="p-hero-title">{NAME}</h1>
           <p className="p-hero-sub">{TAGLINE}</p>
 

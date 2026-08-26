@@ -72,10 +72,7 @@ export default function ContactsSection() {
           <input type="tel" value={values.phone} onChange={(e) => update("phone", e.target.value)} />
         </div>
 
-        <div className="d-field">
-          <label>LinkedIn</label>
-          <input type="url" placeholder="https://linkedin.com/in/…" value={values.linkedin} onChange={(e) => update("linkedin", e.target.value)} />
-        </div>
+
 
         <div className="d-field">
           <label>GitHub</label>
